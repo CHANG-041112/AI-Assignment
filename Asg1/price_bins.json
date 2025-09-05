@@ -1,0 +1,15 @@
+{
+  "bins": [
+    -Infinity,
+    254999.0,
+    450000.0,
+    675000.0,
+    Infinity
+  ],
+  "labels": [
+    "Budget",
+    "Mid",
+    "Upper",
+    "Premium"
+  ]
+}

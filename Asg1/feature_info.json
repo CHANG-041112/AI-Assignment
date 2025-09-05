@@ -1,0 +1,16 @@
+{
+  "numeric": [
+    "mileage_num",
+    "engine_num",
+    "max_power_num",
+    "torque_num",
+    "age"
+  ],
+  "categorical": [
+    "fuel",
+    "seller_type",
+    "transmission",
+    "owner",
+    "brand"
+  ]
+}
